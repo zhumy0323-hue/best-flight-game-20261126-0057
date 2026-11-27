@@ -1,0 +1,6 @@
+[
+  { "name": "1-dawn-title.jpg", "query": "?shot=start&seed=1" },
+  { "name": "2-rings.jpg", "query": "?shot=play&seed=1" },
+  { "name": "3-final-approach.jpg", "query": "?shot=approach&seed=1" },
+  { "name": "4-mission-complete.jpg", "query": "?shot=end&seed=1" }
+]
